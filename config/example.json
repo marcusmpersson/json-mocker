@@ -1,0 +1,10 @@
+[
+  {
+    "route": "/",
+    "method": "POST",
+    "response": {
+      "status": 200,
+      "response": "Hello World"
+    }
+  }
+]
